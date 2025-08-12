@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🎯 Guess the Number</h1>
+        <p>Pick a number between <strong>1</strong> and <strong>100</strong></p>
+        
+        <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100">
+        
+        <div class="buttons">
+            <button id="btn" onclick="guessing()">Check</button>
+            <button id="resetBtn" onclick="resetGame()">Play Again</button>
+        </div>
+        
+        <p id="msg"></p>
+        <p class="attempts">Attempts: <span id="attemptCount">0</span></p>
+        <p class="timer">⏳ Time Left: <span id="timer">30</span>s</p>
+    </div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Game Script -->
+    <script src="intex.js"></script>
+</b

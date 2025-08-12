@@ -1,0 +1,108 @@
+/* Background animation */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Game card */
+.game-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    box-shadow: 0px 5px 25px rgba(1,1,1,1);
+}
+
+/* Title */
+h1 {
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+/* Input */
+#guessInput {
+    padding: 12px;
+    width: 80%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 1.5s ease;
+}
+
+#btn {
+    background: #4caf50;
+    color: white;
+}
+
+#btn:hover {
+    background: #5f45a0;
+    transform: scale(1.05);
+}
+
+#resetBtn {
+    background: #f44336;
+    color: white;
+}
+
+#resetBtn:hover {
+    background: #d32f2f;
+    transform: scale(1.05);
+}
+
+/* Message */
+#msg {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#msg.show {
+    opacity: 1;
+}
+
+/* Attempts and Timer */
+.attempts, .timer {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.timer {
+    font-weight: bold;
+    color: #ff0808;
+}
